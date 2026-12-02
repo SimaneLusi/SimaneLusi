@@ -12,7 +12,7 @@ Aspiring quantitative analyst with a background in Computer Science, Mathematics
 
 ## Featured project
 
-### [ZARONIA OIS Curve Bootstrapper](https://github.com/YOUR-USERNAME/YOUR-REPO-NAME)
+### [ZARONIA OIS Curve Bootstrapper](https://github.com/SimaneLusi/ZARONIA-OIS-CURVE)
 
 A Julia implementation that bootstraps a ZARONIA overnight index swap curve from par swap quotes. It produces discount factors, zero rates and forward rates, handles pillars with missing quotes using interpolation and Newton-Raphson root finding, and reprices the input quotes to check the fit.
 
